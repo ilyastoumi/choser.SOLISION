@@ -29,7 +29,7 @@ namespace choserTEST
             }
             else
             {
-                MessageBox.Show($"Dernier bouton cliqué :{lastResult.ToString()}");
+                MessageBox.Show($"the last button clicked:{lastResult.ToString()}");
             }
         }
 
